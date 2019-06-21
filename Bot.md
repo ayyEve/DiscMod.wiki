@@ -1,8 +1,9 @@
 see https://discord.js.org/#/docs/main/stable/class/Client for things not listed here
 
 # Properties:
-`Bot.bot`: the Discord.Client object that this bot uses  
+`Bot.client`: the Discord.Client object that this bot uses  
 `Bot.prefix`: the prefix  
+`Bot.modules`: the modules this bot has loaded  
 
 # Methods
 `constructor(?Object options, ?string modulePath): the constructor  
